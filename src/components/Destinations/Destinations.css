@@ -1,0 +1,128 @@
+/* ===== Section ===== */
+.dest-section {
+  padding: 90px 20px;
+  background: #fff;
+}
+
+
+/* Header */
+.dest-section .section-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dest-section .section-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+}
+
+.dest-section .section-header p {
+  color: #666;
+  margin-top: 5px;
+}
+
+/* Grid */
+.dest-section .dest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.dest-section .dest-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  cursor: pointer;
+
+  transform: translateY(30px);
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+/* Delay animation */
+.dest-section .dest-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+/* Image */
+.dest-section .card-img {
+  position: relative;
+}
+
+.dest-section .card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+/* Overlay */
+.dest-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* Content */
+.dest-section .card-content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  color: #fff;
+}
+
+.dest-section .location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* Text */
+.dest-section .card-content p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Button */
+.dest-section .explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hover Effect */
+.dest-section .dest-card:hover img {
+  transform: scale(1.1);
+}
+
+.dest-section .dest-card:hover .overlay {
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dest-section .dest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dest-section .card-img {
+    height: 280px;
+  }
+}

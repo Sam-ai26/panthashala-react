@@ -1,0 +1,12 @@
+.glass-nav {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  max-width: 1600px;
+  width: 98%;
+left: 50%;
+transform: translateX(-50%);
+border-radius: 50px;
+margin: 10px 0 0 0;
+}
+
+.glass-nav .book-btn{background: #027e48;}
